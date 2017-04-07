@@ -1,0 +1,1 @@
+[model iondywiduowy oraz repr. typu](https://www.dropbox.com/s/ik2hxituhmbrxjb/model%20indywiduowy%20oraz%20reprezentacja%20typu.jpg?dl=0)
