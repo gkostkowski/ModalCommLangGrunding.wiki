@@ -1,0 +1,1 @@
+[dodawanie obserwacji oraz zadawanie zapytania](https://www.dropbox.com/s/vb3fmif1xykeb52/opis%20dzia%C5%82an%20-%20dodawanie%20obserwacji%20oraz%20zadanie%20zapytania.jpg?dl=0)
